@@ -1,0 +1,384 @@
+/* =========================================================
+   GLOBAL STYLES — Mediaforce Canada Prototype
+   Designed for a corporate-clean, modern, friendly feel
+   ========================================================= */
+
+/* ---------- RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #212121;
+  background-color: #fff;
+  line-height: 1.6;
+}
+
+/* ---------- GLOBAL CONTAINERS ---------- */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ---------- HEADINGS ---------- */
+h1, h2, h3 {
+  font-weight: 700;
+  color: #0056B3;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* ---------- BUTTONS ---------- */
+.btn-primary, .btn-secondary {
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff;
+  background-color: #0056B3;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-secondary {
+  background-color: #D32F2F;
+}
+
+.btn-primary:hover, .btn-secondary:hover {
+  background-color: #003d80;
+  transform: translateY(-2px);
+}
+
+/* ---------- HEADER ---------- */
+.header {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #D32F2F;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #212121;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  color: #0056B3;
+}
+
+/* ---------- MOBILE MENU ---------- */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .nav ul {
+    display: none;
+    flex-direction: column;
+    background: #fff;
+    position: absolute;
+    top: 70px;
+    right: 10px;
+    width: 200px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    padding: 1rem;
+  }
+
+  .nav.active ul {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .btn-primary {
+    display: none;
+  }
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  min-height: 80vh;
+  background: linear-gradient(135deg, #e3f2fd 0%, #ffffff 100%);
+  padding: 4rem 0;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.hero-form {
+  flex: 1;
+  min-width: 300px;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.hero-form h3 {
+  margin-bottom: 1rem;
+  color: #0056B3;
+}
+
+.hero-form input,
+.hero-form select {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* ---------- SERVICES ---------- */
+.services {
+  padding: 4rem 0;
+  background: #f5f5f5;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.service-card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+/* ---------- SOCIAL PROOF ---------- */
+.proof {
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.stat {
+  background: #f5f5f5;
+  padding: 1.2rem;
+  border-radius: 10px;
+}
+
+.stat .counter {
+  font-size: 2rem;
+  color: #0056B3;
+  font-weight: 700;
+}
+
+/* ---------- PORTFOLIO ---------- */
+.portfolio {
+  padding: 4rem 0;
+  background: #fff;
+}
+
+.filter-buttons {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.filter-btn {
+  border: 1px solid #0056B3;
+  color: #0056B3;
+  padding: 0.5rem 1rem;
+  margin: 0.3rem;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.filter-btn.active, .filter-btn:hover {
+  background: #0056B3;
+  color: #fff;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.portfolio-item {
+  background: #f5f5f5;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 10px;
+}
+
+/* ---------- PRICING ---------- */
+.pricing {
+  padding: 4rem 0;
+  background: #f5f5f5;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.price-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* ---------- CONTACT FORM ---------- */
+.contact {
+  padding: 4rem 0;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  background: #0056B3;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 0;
+  position: relative;
+}
+
+.footer-tools {
+  margin-top: 1rem;
+}
+
+.footer-tools button,
+.footer-tools select {
+  margin: 0 0.3rem;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ---------- WHATSAPP BUTTON ---------- */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #4CAF50;
+  color: #fff;
+  font-size: 1.5rem;
+  padding: 0.7rem 1rem;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.1);
+}
+/* =========================================================
+   FADE-IN SCROLL ANIMATIONS
+   ========================================================= */
+   .fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+  }
+  
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+/* ---------- RESPONSIVENESS ---------- */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-form {
+    margin-top: 2rem;
+  }
+}

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mediaforce Canada | Digital Marketing & Web Design Agency</title>
+  <meta name="description" content="A trusted website design and digital marketing agency in Canada since 1996. Web Design, SEO, Google Ads, Social Media, and more." />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+
+</head>
+<body>
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">Mediaforce<span>.</span></div>
+      <nav class="nav" id="navbar">
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn-primary">Book Consultation</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section id="hero" class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>We Help Solve Your Biggest Problems FAST.</h1>
+        <p>A trusted website design and digital marketing agency since 1996.</p>
+      </div>
+      <div class="hero-form">
+        <h3>Book Your Free Consultation</h3>
+        <form action="https://formspree.io/f/yourformid" method="POST">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="text" name="business" placeholder="Business Name" required />
+          <input type="url" name="website" placeholder="Website URL" />
+          <input type="text" name="budget" placeholder="Estimated Budget (CAD)" />
+          <select name="service" required>
+            <option value="">Select Service</option>
+            <option>Web Design</option>
+            <option>SEO</option>
+            <option>Google Ads Management</option>
+            <option>Social Media Marketing</option>
+            <option>Secure Web Hosting</option>
+            <option>Website Maintenance</option>
+          </select>
+          <button type="submit" class="btn-primary">Book Free Consultation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES SECTION ===================== -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="service-grid">
+        <div class="service-card">
+          <h3>Web Design</h3>
+          <p>Design your brand’s digital experience with us.</p>
+        </div>
+        <div class="service-card">
+          <h3>SEO</h3>
+          <p>Results-driven search engine optimization.</p>
+        </div>
+        <div class="service-card">
+          <h3>Google Ads Management</h3>
+          <p>Certified Google Ads PPC Experts.</p>
+        </div>
+        <div class="service-card">
+          <h3>Social Media Marketing</h3>
+          <p>Facebook, Instagram, LinkedIn, and TikTok Ads.</p>
+        </div>
+        <div class="service-card">
+          <h3>Secure Web Hosting</h3>
+          <p>Reliable hosting with full security and performance.</p>
+        </div>
+        <div class="service-card">
+          <h3>Website Maintenance</h3>
+          <p>Keep your website optimized, updated, and secure.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SOCIAL PROOF SECTION ===================== -->
+  <section class="proof" id="proof">
+    <div class="container">
+      <h2>See What Our PPC Campaigns Are Doing for Businesses</h2>
+      <p>Clients trust us because we deliver real results. More customers. More growth.</p>
+      <div class="stats-grid">
+        <div class="stat"><span class="counter" data-target="403.7">0</span>%<p>Leads Increased - Financial Company</p></div>
+        <div class="stat"><span class="counter" data-target="553">0</span>%<p>CTR Boost - Wellness Company</p></div>
+        <div class="stat"><span class="counter" data-target="343">0</span>%<p>Conversion Rate Surge - Renovation Company</p></div>
+        <div class="stat"><span class="counter" data-target="12.9">0</span>x<p>ROI Increase - Global Retail Company</p></div>
+        <div class="stat"><span class="counter" data-target="67.9">0</span>%<p>Cost Per Conversion Reduction - Industrial Equipment Supplier</p></div>
+        <div class="stat"><span class="counter" data-target="1092">0</span>%<p>Higher CTR After Optimization - Bed Store</p></div>
+      </div>
+      <a href="#contact" class="btn-secondary">Book a One-on-One With Our Founder</a>
+    </div>
+  </section>
+
+  <!-- ===================== PORTFOLIO SECTION ===================== -->
+  <section id="portfolio" class="portfolio">
+    <div class="container">
+      <h2>Our Work</h2>
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Design</button>
+        <button class="filter-btn" data-filter="seo">SEO</button>
+        <button class="filter-btn" data-filter="ads">PPC</button>
+        <button class="filter-btn" data-filter="social">Social Media</button>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-item" data-category="web">Project 1</div>
+        <div class="portfolio-item" data-category="seo">Project 2</div>
+        <div class="portfolio-item" data-category="ads">Project 3</div>
+        <div class="portfolio-item" data-category="social">Project 4</div>
+        <div class="portfolio-item" data-category="web">Project 5</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRICING SECTION ===================== -->
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <h2>Our Packages</h2>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Starter</h3>
+          <p>Best for small businesses starting online.</p>
+          <p class="price">From $999</p>
+          <a href="#contact" class="btn-primary">Get Quote</a>
+        </div>
+        <div class="price-card">
+          <h3>Growth</h3>
+          <p>For businesses looking to scale up.</p>
+          <p class="price">From $2,499</p>
+          <a href="#contact" class="btn-primary">Get Quote</a>
+        </div>
+        <div class="price-card">
+          <h3>Enterprise</h3>
+          <p>For large businesses and corporate clients.</p>
+          <p class="price">Custom</p>
+          <a href="#contact" class="btn-primary">Get Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT / FORM SECTION ===================== -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Book a Free Consultation</h2>
+      <form action="https://formspree.io/f/yourformid" method="POST" class="contact-form">
+        <input type="text" name="name" placeholder="Full Name" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <input type="tel" name="phone" placeholder="Phone" required />
+        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+        <select name="service" required>
+          <option value="">Select Service</option>
+          <option>Web Design</option>
+          <option>SEO</option>
+          <option>Google Ads Management</option>
+          <option>Social Media Marketing</option>
+          <option>Secure Web Hosting</option>
+          <option>Website Maintenance</option>
+        </select>
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Mediaforce Canada. All Rights Reserved.</p>
+      <div class="footer-tools">
+        <button id="fontToggle">A+</button>
+        <button id="contrastToggle">🌓</button>
+        <select id="currencySelect">
+          <option>CAD</option>
+          <option>USD</option>
+        </select>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky WhatsApp Button -->
+  <a href="https://wa.me/11234567890" class="whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp">💬</a>
+
+  <!-- Placeholder for Analytics -->
+  <!-- <script> // Google Analytics or tracking scripts here </script> -->
+
+  <!-- External JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
